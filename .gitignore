@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / C extensions
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+# You should never track your virtual environment folder
+venv/
+env/
+.env
+dataset/
+
+# Trained models and checkpoints
+# These are generated artifacts, not source code
+*.pth
+*.pt
+
+# Experiment tracking logs
+# This is created by wandb in offline mode
+wandb/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# IDE configuration files
+.vscode/
+.idea/
+
+# Data files
+# It's good practice to not track large datasets in git.
+# Uncomment the line below if you don't want the dataset in your repository.
+# dataset/
